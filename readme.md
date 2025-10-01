@@ -35,7 +35,7 @@ Config.Combinations = {
             { name = "cigarette", amount = 1 },
         },
         parameters = {
-            label = "Rolling a cigarette...",
+            message = "Rolling a cigarette...",
             duration = 6000, -- milliseconds
         }
     },
@@ -46,7 +46,7 @@ Config.Combinations = {
             { name = "dough", amount = 1 },
         },
         parameters = {
-            label = "Preparing dough...",
+            message = "Preparing dough...",
             duration = 8000,
         }
     },
